@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhruv Pathak — Software Developer &amp; CS Student</title>
+  <meta name="description"
+    content="Portfolio of Dhruv Pathak, B.Tech Computer Science student at LPU, Punjab. Front-end developer, NLP enthusiast, and builder of tech for social good." />
+  <meta name="keywords"
+    content="Dhruv Pathak, portfolio, software developer, front-end developer, CS student, LPU, NLP, web development, Python, JavaScript" />
+  <meta name="author" content="Dhruv Pathak" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Dhruv Pathak — Software Developer &amp; CS Student" />
+  <meta property="og:description"
+    content="B.Tech CSE student at LPU building accessible web experiences and NLP-powered tools. Check out my projects and get in touch." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://github.com/dhruvvv77" />
+  <meta property="og:image" content="assets/images/profile.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Dhruv Pathak — Software Developer" />
+  <meta name="twitter:description" content="B.Tech CSE @ LPU | Front-End Dev | NLP Enthusiast" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       PAGE LOADER
+  ═══════════════════════════════════════════ -->
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-logo">DP</div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SCROLL PROGRESS BAR
+  ═══════════════════════════════════════════ -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════
+       CUSTOM CURSOR
+  ═══════════════════════════════════════════ -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ── Skip to Content (Accessibility) ── -->
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- ═══════════════════════════════════════════
+       1. NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo" id="nav-logo" aria-label="DP — Home">DP</a>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#hero" data-section="hero" class="active">Home</a>
+        <a href="#about" data-section="about">About</a>
+        <a href="#education" data-section="education">Education</a>
+        <a href="#skills" data-section="skills">Skills</a>
+        <a href="#experience" data-section="experience">Experience</a>
+        <a href="#projects" data-section="projects">Projects</a>
+        <a href="#contact" data-section="contact">Contact</a>
+      </div>
+
+      <div class="nav-right">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       2. HERO SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+      <div class="gradient-orb orb-3"></div>
+    </div>
+    <div class="dot-grid" aria-hidden="true"></div>
+
+    <div class="container hero-content">
+      <div class="hero-avatar reveal">
+        <img src="assets/images/profile.png" alt="Dhruv Pathak Profile Avatar" />
+      </div>
+      <p class="hero-greeting reveal">Welcome to my portfolio</p>
+      <h1 class="hero-name reveal reveal-delay-1">
+        <span id="typewriter-text"></span><span class="typewriter-cursor"></span>
+      </h1>
+      <p class="hero-subtitle reveal reveal-delay-2">
+        <span id="rotating-subtitle" class="rotating-text">Front-End Developer</span>
+      </p>
+
+      <div class="hero-socials reveal reveal-delay-2">
+        <a href="https://github.com/dhruvvv77" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+          title="GitHub">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/dhruv-pathak-76a81328b/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/pathak_dhruv.07/" target="_blank" rel="noopener noreferrer"
+          aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+          </svg>
+        </a>
+        <a href="mailto:dhruvpathak7300@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="hero-ctas reveal reveal-delay-3">
+        <a href="#projects" class="btn btn-primary" id="cta-projects">View Projects</a>
+        <a href="https://docs.google.com/document/d/1dhbSPqQsC4K7n4qQO4BUAd-27wPO3Hay/edit" target="_blank"
+          rel="noopener noreferrer" class="btn btn-outline" id="cta-resume">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Download Resume
+        </a>
+        <a href="#contact" class="btn btn-accent" id="cta-contact">Hire Me</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <!-- ═══════════════════════════════════════════
+         3. ABOUT SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">About Me<span class="accent-dot">.</span></h2>
+          <p class="section-subtitle">A bit about who I am, where I come from, and what drives me.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <p>
+              Hey there! I'm <span class="highlight">Dhruv Pathak</span>, a passionate first-year B.Tech Computer
+              Science student at <span class="highlight">Lovely Professional University (LPU)</span>, Punjab.
+              Originally, I come from Hathras, Uttar Pradesh.
+            </p>
+            <p>
+              My coding journey focuses heavily on <span class="highlight">Front-End Development</span> and <span
+                class="highlight">Natural Language Processing (NLP)</span>. I love translating complex challenges into
+              elegant, highly interactive, and accessible digital experiences that feel intuitive to users.
+            </p>
+            <p>
+              Beyond technical skills, I am deeply committed to <span class="highlight">tech for social good</span>.
+              Whether it is assisting individuals with visual impairment through hardware-based object detection (like
+              project EVA) or emotional analysis via NLP diaries, I believe software should actively improve lives.
+            </p>
+          </div>
+
+          <div class="about-stats-container reveal reveal-delay-1">
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-number">3+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">5+</span>
+                <span class="stat-label">Technologies</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">1st Yr</span>
+                <span class="stat-label">CSE Student</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         4. EDUCATION SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Education<span class="accent-dot">.</span></h2>
+          <p class="section-subtitle">My academic foundations and learning journey.</p>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item reveal" id="edu-lpu">
+            <span class="timeline-year">2024 – 2028</span>
+            <h3 class="timeline-title">B.Tech in Computer Science &amp; Engineering</h3>
+            <p class="timeline-desc">Lovely Professional University, Punjab</p>
+            <span class="timeline-cgpa">CGPA: 8.5 (Target)</span>
+          </div>
+
+          <div class="timeline-item reveal reveal-delay-1" id="edu-12th">
+            <span class="timeline-year">2024</span>
+            <h3 class="timeline-title">Class XII (Senior Secondary)</h3>
+            <p class="timeline-desc">BLS International School, Hathras</p>
+            <span class="timeline-cgpa">Completed CBSE Board</span>
+          </div>
+
+          <div class="timeline-item reveal reveal-delay-2" id="edu-10th">
+            <span class="timeline-year">2022</span>
+            <h3 class="timeline-title">Class X (Secondary School)</h3>
+            <p class="timeline-desc">BLS International School, Hathras</p>
+            <span class="timeline-cgpa">Completed CBSE Board</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         5. SKILLS SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">My Skills<span class="accent-dot">.</span></h2>
+          <p class="section-subtitle">Technologies and tools I work with on a regular basis.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Card 1: Front-End -->
+          <div class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" aria-hidden="true">🎨</div>
+              <h3>Front-End</h3>
+            </div>
+
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>HTML5</span><span>90%</span></div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="90%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>CSS3</span><span>85%</span></div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>JavaScript</span><span>80%</span></div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="80%"></div>
+              </div>
+            </div>
+
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Programming -->
+          <div class="skill-card reveal reveal-delay-1">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" aria-hidden="true">⚡</div>
+              <h3>Programming</h3>
+            </div>
+
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Python</span><span>85%</span></div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>C Language</span><span>75%</span></div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="75%"></div>
+              </div>
+            </div>
+
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C Language</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Database -->
+          <div class="skill-card reveal reveal-delay-2">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" aria-hidden="true">🗄️</div>
+              <h3>Database</h3>
+            </div>
+
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>SQL</span><span>80%</span></div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="80%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>PostgreSQL</span><span>70%</span></div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="70%"></div>
+              </div>
+            </div>
+
+            <div class="skill-tags">
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">PostgreSQL</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Tools -->
+          <div class="skill-card reveal reveal-delay-3">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" aria-hidden="true">🛠️</div>
+              <h3>Tools</h3>
+            </div>
+
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Git &amp; GitHub</span><span>85%</span></div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>VS Code</span><span>90%</span></div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="90%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>Streamlit</span><span>75%</span></div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="75%"></div>
+              </div>
+            </div>
+
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Streamlit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         6. EXPERIENCE SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">My Journey<span class="accent-dot">.</span></h2>
+          <p class="section-subtitle">A timeline of my projects, hackathons, and technical engagements.</p>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Card 1 -->
+          <div class="experience-card reveal">
+            <div class="card-icon" aria-hidden="true">💻</div>
+            <h3>Personal Projects</h3>
+            <span class="card-date">2024 – Present</span>
+            <p>Building real-world applications using Python, NLP, and modern front-end tech. Focusing on clean modular
+              architecture, performance, and accessibility.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="experience-card reveal reveal-delay-1">
+            <div class="card-icon" aria-hidden="true">🌐</div>
+            <h3>Open Source Contribution</h3>
+            <span class="card-date">2025</span>
+            <p>Eagerly preparing to contribute to open-source software libraries, fixing UI bugs, and collaborating with
+              global developer groups.</p>
+            <span class="coming-soon-badge">Coming Soon</span>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="experience-card reveal reveal-delay-2">
+            <div class="card-icon" aria-hidden="true">🏆</div>
+            <h3>Hackathons &amp; Events</h3>
+            <span class="card-date">2025</span>
+            <p>Participating in university-level coding events and planning for national-level hackathons. Solving
+              problems under time constraints.</p>
+            <span class="coming-soon-badge">Coming Soon</span>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="experience-card reveal reveal-delay-3">
+            <div class="card-icon" aria-hidden="true">💼</div>
+            <h3>Internships</h3>
+            <span class="card-date">Future Scope</span>
+            <p>Seeking front-end and software engineering internships. Ready to adapt to product environments, write
+              testable code, and learn from seniors.</p>
+            <span class="coming-soon-badge"
+              style="color: var(--accent); border-color: rgba(108,99,255,0.2); background: rgba(108,99,255,0.08);">Future
+              Goal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         7. PROJECTS SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Projects<span class="accent-dot">.</span></h2>
+          <p class="section-subtitle">Featured works showcasing my developer stack and problem-solving skills.</p>
+        </div>
+
+        <div class="project-filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="python">Python</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="hardware">Hardware</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Smart Adaptive Diary -->
+          <div class="project-card reveal" data-category="python web">
+            <div class="project-card-body">
+              <div class="project-header">
+                <h3 class="project-title">Smart Adaptive Diary</h3>
+                <span class="status-badge in-dev">🔧 In Development</span>
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">NLP</span>
+                <span class="project-tag">Streamlit</span>
+                <span class="project-tag">SQL</span>
+              </div>
+              <p class="project-desc">
+                An intelligent journaling application that analyses writing sentiment in real-time, recognizes emotional
+                patterns, and adapts conversations to support user wellness.
+              </p>
+
+              <div class="project-details" id="project-details-sad">
+                <div class="project-details-inner">
+                  <ul>
+                    <li>Performs mood detection via NLP sentiment classification.</li>
+                    <li>Utilises adaptive response matching to personality traits.</li>
+                    <li>Saves user data securely with SQL databases.</li>
+                    <li>Designed an interactive interface via Streamlit framework.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/dhruvvv77" target="_blank" rel="noopener noreferrer"
+                  class="btn-sm btn-primary">View on GitHub</a>
+                <button class="btn-sm btn-ghost" id="btn-details-sad" aria-expanded="false"
+                  onclick="toggleProjectDetails('sad')">Learn More →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- EVA Smart Glasses -->
+          <div class="project-card reveal reveal-delay-1" data-category="hardware">
+            <div class="project-card-body">
+              <div class="project-header">
+                <h3 class="project-title">EVA — Smart Glasses</h3>
+                <span class="status-badge completed">✅ Prototype Done</span>
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">ESP32</span>
+                <span class="project-tag">Embedded C</span>
+                <span class="project-tag">Camera Module</span>
+                <span class="project-tag">Audio Pipeline</span>
+              </div>
+              <p class="project-desc">
+                Wearable assistive smart glasses designed to help visually impaired individuals. Captures surroundings
+                and translates objects into auditory cues.
+              </p>
+
+              <div class="project-details" id="project-details-eva">
+                <div class="project-details-inner">
+                  <ul>
+                    <li>Engineered wearable prototype powered by ESP32 microcontroller.</li>
+                    <li>Integrated real-time camera feeds for object detection.</li>
+                    <li>Designed audio announcement pipeline for user updates.</li>
+                    <li>Optimized C code for resource-constrained hardware performance.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/dhruvvv77" target="_blank" rel="noopener noreferrer"
+                  class="btn-sm btn-primary">View on GitHub</a>
+                <button class="btn-sm btn-ghost" id="btn-details-eva" aria-expanded="false"
+                  onclick="toggleProjectDetails('eva')">Learn More →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Portfolio Website -->
+          <div class="project-card reveal reveal-delay-2" data-category="web">
+            <div class="project-card-body">
+              <div class="project-header">
+                <h3 class="project-title">Developer Portfolio</h3>
+                <span class="status-badge completed">🚀 Live</span>
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">CSS3 (Variables)</span>
+                <span class="project-tag">JavaScript (Vanilla)</span>
+                <span class="project-tag">SEO</span>
+              </div>
+              <p class="project-desc">
+                This exact developer space! Highly refined single-page portfolio engineered with modern glassmorphism,
+                accessibility focus, page loaders, and a dark/light system.
+              </p>
+
+              <div class="project-details" id="project-details-portfolio">
+                <div class="project-details-inner">
+                  <ul>
+                    <li>Links to modular external stylesheets and script structures.</li>
+                    <li>Enforces custom fine-pointer trailing cursor and theme memory.</li>
+                    <li>Optimized for speed, SEO crawling structure, and lazy loaded assets.</li>
+                    <li>Form submission integrated with Web3Forms fallback.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/dhruvvv77" target="_blank" rel="noopener noreferrer"
+                  class="btn-sm btn-primary">View on GitHub</a>
+                <button class="btn-sm btn-ghost" id="btn-details-portfolio" aria-expanded="false"
+                  onclick="toggleProjectDetails('portfolio')">Learn More →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Placeholder -->
+          <div class="project-card placeholder reveal reveal-delay-3">
+            <div class="placeholder-icon" aria-hidden="true">+</div>
+            <p class="placeholder-text">More Projects Coming Soon</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         8. CERTIFICATIONS SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Certifications<span class="accent-dot">.</span></h2>
+          <p class="section-subtitle">Verifiable credentials representing my independent learning modules.</p>
+        </div>
+
+        <div class="certs-grid">
+          <!-- Cert 1 -->
+          <div class="cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">📜</div>
+            <h3>Python Certification</h3>
+            <p class="cert-issuer">Saylor Academy</p>
+            <p class="cert-date">Issued 2025</p>
+            <a href="#" class="btn-sm btn-ghost" target="_blank" rel="noopener noreferrer">View Certificate</a>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="cert-card reveal reveal-delay-1">
+            <div class="cert-icon" aria-hidden="true">📊</div>
+            <h3>Big Data Certification</h3>
+            <p class="cert-issuer">Infosys Springboard</p>
+            <p class="cert-date">Issued 2025</p>
+            <a href="#" class="btn-sm btn-ghost" target="_blank" rel="noopener noreferrer">View Certificate</a>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="cert-card reveal reveal-delay-2">
+            <div class="cert-icon" aria-hidden="true">🚀</div>
+            <h3>Next Certification</h3>
+            <p class="cert-issuer">In Progress</p>
+            <p class="cert-date">Expected 2026</p>
+            <button class="btn-sm btn-ghost" style="pointer-events: none; opacity: 0.5;">Learning...</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         9. ACHIEVEMENTS SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Achievements<span class="accent-dot">.</span></h2>
+          <p class="section-subtitle">Academic highlights and milestones reached during B.Tech studies.</p>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- Achievement 1 -->
+          <div class="achievement-card reveal">
+            <div class="achievement-icon" aria-hidden="true">🧠</div>
+            <div class="achievement-content">
+              <h3>150+ Coding Problems</h3>
+              <p>Solved algorithms and data structure problems on platforms like LeetCode and GeeksforGeeks.</p>
+            </div>
+          </div>
+
+          <!-- Achievement 2 -->
+          <div class="achievement-card reveal reveal-delay-1">
+            <div class="achievement-icon" aria-hidden="true">🤖</div>
+            <div class="achievement-content">
+              <h3>NLP Concepts Mastery</h3>
+              <p>Learnt core foundations of NLP parsing, tokenizer logic, and models to design smart journaling logic.
+              </p>
+            </div>
+          </div>
+
+          <!-- Achievement 3 -->
+          <div class="achievement-card reveal reveal-delay-2">
+            <div class="achievement-icon" aria-hidden="true">👓</div>
+            <div class="achievement-content">
+              <h3>EVA Hardware Success</h3>
+              <p>Successfully integrated ESP32 systems with local camera components for real-time auditory
+                notifications.</p>
+            </div>
+          </div>
+
+          <!-- Achievement 4 -->
+          <div class="achievement-card reveal reveal-delay-3">
+            <div class="achievement-icon" aria-hidden="true">📚</div>
+            <div class="achievement-content">
+              <h3>Self-Directed Learner</h3>
+              <p>Successfully cleared Infosys and Saylor curriculum metrics within the first semester of university.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         10. GITHUB STATS SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="github">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">GitHub Analytics<span class="accent-dot">.</span></h2>
+          <p class="section-subtitle">Live repository performance and developer profile indicators.</p>
+        </div>
+
+        <div class="github-grid reveal">
+          <!-- Card 1 -->
+          <div class="github-card">
+            <img id="github-stats-img"
+              src="https://github-readme-stats.vercel.app/api?username=dhruvvv77&show_icons=true&theme=dark"
+              alt="Dhruv Pathak GitHub Stats" />
+          </div>
+
+          <!-- Card 2 -->
+          <div class="github-card">
+            <img id="github-langs-img"
+              src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvvv77&layout=compact&theme=dark"
+              alt="Dhruv Pathak Top Languages" />
+          </div>
+
+          <!-- Card 3 -->
+          <div class="github-card">
+            <img id="github-streak-img"
+              src="https://github-readme-streak-stats.herokuapp.com/?user=dhruvvv77&theme=dark"
+              alt="Dhruv Pathak Streak Stats" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         11. CONTACT SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <h2>Let's Build<br><span class="accent-text">Something Together</span><span class="accent-dot">.</span></h2>
+            <p>
+              Whether you have an internship opportunity, a project to build, or simply want to speak about NLP
+              developments — my inbox is open!
+            </p>
+
+            <div class="contact-details">
+              <!-- Email -->
+              <a href="mailto:dhruvpathak7300@gmail.com" class="contact-detail-item" aria-label="Mail Dhruv Pathak">
+                <div class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                  </svg>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-label">Email</span>
+                  <span class="detail-value">dhruvpathak7300@gmail.com</span>
+                </div>
+              </a>
+
+              <!-- Phone -->
+              <a href="tel:+917300668423" class="contact-detail-item" aria-label="Call Dhruv Pathak">
+                <div class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M6.62 10.79a15.15 15.15 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.27 11.72 11.72 0 003.79.6 1 1 0 011 1v3.5a1 1 0 01-1 1A16 16 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.6 3.79 1 1 0 01-.27 1.11z" />
+                  </svg>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-label">Phone</span>
+                  <span class="detail-value">+91 73006 68423</span>
+                </div>
+              </a>
+
+              <!-- Location -->
+              <div class="contact-detail-item">
+                <div class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z" />
+                  </svg>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">LPU, Punjab / Hathras, UP</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://github.com/dhruvvv77" target="_blank" rel="noopener noreferrer" class="social-link"
+                aria-label="GitHub Profile" title="GitHub">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/dhruv-pathak-76a81328b/" target="_blank" rel="noopener noreferrer"
+                class="social-link" aria-label="LinkedIn Profile" title="LinkedIn">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/pathak_dhruv.07/" target="_blank" rel="noopener noreferrer"
+                class="social-link" aria-label="Instagram Profile" title="Instagram">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal reveal-delay-1" id="contact-form" novalidate>
+            <div class="form-group">
+              <input type="text" id="form-name" name="name" placeholder="Your Name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <input type="email" id="form-email" name="email" placeholder="Your Email" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <textarea id="form-message" name="message" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn-submit" id="btn-submit">
+              <span class="btn-text">Send Message</span>
+              <span class="spinner"></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       12. FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="container footer-content">
+      <div class="footer-socials">
+        <a href="https://github.com/dhruvvv77" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg
+            viewBox="0 0 24 24">
+            <path
+              d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+          </svg></a>
+        <a href="https://www.linkedin.com/in/dhruv-pathak-76a81328b/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn"><svg viewBox="0 0 24 24">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg></a>
+        <a href="https://www.instagram.com/pathak_dhruv.07/" target="_blank" rel="noopener noreferrer"
+          aria-label="Instagram"><svg viewBox="0 0 24 24">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+          </svg></a>
+      </div>
+      <p class="footer-text">Designed &amp; Built by Dhruv Pathak <span class="heart" aria-hidden="true">♥</span> 2026
+      </p>
+      <p class="footer-tech">Powered by HTML5, CSS3, &amp; Vanilla JavaScript</p>
+      <a href="#hero" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       JAVASCRIPT
+  ═══════════════════════════════════════════ -->
+  <script src="script.js" defer></script>
+</body>
+
+</html>
